@@ -2,67 +2,137 @@
 
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Beans n Brook Cafe</title>
-  <style>
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      background: #f5f1ea;
-      color: #333;
-      text-align: center;
-    }
-    header {
-      background: #3e2c23;
-      color: white;
-      padding: 40px 20px;
-    }
-    section {
-      padding: 30px;
-    }
-    .menu {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 15px;
-    }
-    .menu div {
-      background: white;
-      padding: 15px;
-      border-radius: 10px;
-      width: 150px;
-    }
-    .btn {
-      display: inline-block;
-      margin-top: 15px;
-      padding: 10px 20px;
-      background: #3e2c23;
-      color: white;
-      text-decoration: none;
-      border-radius: 5px;
-    }
-    footer {
-      background: #3e2c23;
-      color: white;
-      padding: 10px;
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Beans n Brook Cafe</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #f8f5f1;
+  color: #333;
+}
+
+/* NAVBAR */
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 40px;
+  background: #3e2c23;
+  color: white;
+}
+
+nav h2 {
+  font-weight: 700;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+}
+
+/* HERO */
+.hero {
+  height: 80vh;
+  background: url('https://images.unsplash.com/photo-1509042239860-f550ce710b93') center/cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 3rem;
+}
+
+.hero p {
+  margin-top: 10px;
+  font-size: 1.2rem;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 25px;
+  background: #3e2c23;
+  color: white;
+  border-radius: 5px;
+  text-decoration: none;
+}
+
+/* SECTIONS */
+section {
+  padding: 60px 40px;
+  text-align: center;
+}
+
+h2 {
+  margin-bottom: 20px;
+}
+
+/* MENU */
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.menu div {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  width: 180px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* FOOTER */
+footer {
+  background: #3e2c23;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+</style>
+
 </head>
+
 <body>
 
-<header>
-  <h1>Beans n Brook Cafe</h1>
-  <p>Your Everyday Coffee Escape ☕</p>
-</header>
+<nav>
+  <h2>Beans n Brook</h2>
+  <div>
+    <a href="#">Home</a>
+    <a href="#">Menu</a>
+    <a href="#">Contact</a>
+  </div>
+</nav>
+
+<div class="hero">
+  <div>
+    <h1>Your Coffee Escape ☕</h1>
+    <p>Fresh brews, cozy vibes & unforgettable moments</p>
+    <a href="#" class="btn">View Menu</a>
+  </div>
+</div>
 
 <section>
   <h2>About Us</h2>
-  <p>A cozy cafe in Mohali offering coffee, pasta, pizza and a great ambiance.</p>
+  <p>Beans n Brook Cafe is a cozy place in Mohali where great coffee meets a relaxing vibe. Perfect for hangouts, work, and chill evenings.</p>
 </section>
 
 <section>
-  <h2>Menu</h2>
+  <h2>Our Menu</h2>
   <div class="menu">
     <div>Cappuccino</div>
     <div>Latte</div>
@@ -74,7 +144,7 @@
 </section>
 
 <section>
-  <h2>Contact</h2>
+  <h2>Visit Us</h2>
   <p>📍 Mohali</p>
   <p>🕙 10:00 AM – 11:00 PM</p>
   <a href="#" class="btn">Contact Now</a>
@@ -86,4 +156,3 @@
 
 </body>
 </html>
-
